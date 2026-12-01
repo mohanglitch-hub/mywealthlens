@@ -1,3 +1,6 @@
 {
-    "claudeCode.useTerminal": true
+    "claudeCode.useTerminal": true,
+    "githubPullRequests.ignoredPullRequestBranches": [
+        "main"
+    ]
 }
